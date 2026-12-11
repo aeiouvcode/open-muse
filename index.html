@@ -254,7 +254,7 @@
     <section class="view" id="view-settings">
       <div class="viewhead"><h2>Settings</h2><span class="sub">Model, key storage and your Personal VM.</span></div>
       <div class="viewbody" style="max-width:640px">
-        <div class="field"><label>Model provider</label>
+        <div class="field"><label for="setprovider">Model provider</label>
           <select id="setprovider">
             <option value="gemini">Gemini (recommended - free tier)</option>
             <option value="engine">On-device (built-in) - private, no key, works offline</option>
@@ -274,7 +274,7 @@
         <div class="field" style="display:flex;gap:9px;align-items:center">
           <input type="checkbox" id="setsavekey" style="width:auto">
           <label for="setsavekey" style="margin:0;display:inline;font-size:13px">Remember key on this device (kept inside your Personal VM - encrypted when a passphrase is set)</label></div>
-        <div class="field"><label>Model</label>
+        <div class="field"><label for="setmodel">Model</label>
           <div>
             <select id="setmodel" style="width:100%"></select>
             <div style="display:flex;gap:8px;margin-top:6px">
@@ -319,8 +319,8 @@
             <button class="swatch" data-theme-pick="violet" title="Violet" style="background:#1a2132"></button>
             <button class="swatch" data-theme-pick="ember" title="Ember" style="background:#241c1a"></button>
             <button class="swatch" data-theme-pick="paper" title="Paper (light)" style="background:#f5f4f1"></button>
-            <select id="setdensity" style="width:auto"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select>
-            <select id="setfont" style="width:auto"><option value="m">Font M</option><option value="s">Font S</option><option value="l">Font L</option></select>
+            <select id="setdensity" aria-label="Density" style="width:auto"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select>
+            <select id="setfont" aria-label="Font size" style="width:auto"><option value="m">Font M</option><option value="s">Font S</option><option value="l">Font L</option></select>
           </div></div>
         <div class="field" style="display:flex;gap:9px;align-items:center">
           <input type="checkbox" id="setstrip" style="width:auto" checked>

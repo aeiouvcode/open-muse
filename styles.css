@@ -13,7 +13,7 @@
    "serious" is the default: restrained, near-monochrome, one quiet accent. */
 :root{
   --bg:#f2efe7; --bg2:#e9e4d7; --panel:#fbf9f3; --panel2:#efeadd; --line:#d9d1bd;
-  --ink:#211c13; --dim:#6f6552; --dim2:#a89e86;
+  --ink:#211c13; --dim:#6f6552; --dim2:#746a53;
   --acc:#bc4518; --acc2:#476a58; --warn:#a5761b; --bad:#a83a28; --ok:#337a4c;
   --r:8px; --pad:22px; --fs:15px;
   --font-ui:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
@@ -22,23 +22,23 @@
 }
 [data-theme="serious"]{
   --bg:#f2efe7; --bg2:#e9e4d7; --panel:#fbf9f3; --panel2:#efeadd; --line:#d9d1bd;
-  --ink:#211c13; --dim:#6f6552; --dim2:#a89e86;
+  --ink:#211c13; --dim:#6f6552; --dim2:#746a53;
   --acc:#bc4518; --acc2:#476a58; --warn:#a5761b; --bad:#a83a28; --ok:#337a4c;
   --r:8px;
 }
 [data-theme="ember"]{
   --bg:#100d0c; --bg2:#161110; --panel:#1c1615; --panel2:#241c1a; --line:#322723;
-  --ink:#efe7e2; --dim:#a3968d; --dim2:#6b5f58;
+  --ink:#efe7e2; --dim:#a3968d; --dim2:#8e7f76;
   --acc:#e08a5a; --acc2:#c9a15a; --warn:#e0b34b; --bad:#e0756a; --ok:#63bd8a;
 }
 [data-theme="violet"]{ /* the original Open Muse palette */
   --bg:#0b0d12; --bg2:#10141d; --panel:#141926; --panel2:#1a2132; --line:#232b3f;
-  --ink:#e8ecf4; --dim:#8b94a9; --dim2:#5b6478;
+  --ink:#e8ecf4; --dim:#8b94a9; --dim2:#798399;
   --acc:#7c6cf5; --acc2:#4ec9b0; --warn:#e8b34b; --bad:#e26d6d; --ok:#56c98d;
 }
 [data-theme="paper"]{
   --bg:#f5f4f1; --bg2:#eceae6; --panel:#ffffff; --panel2:#f0eeea; --line:#dcd8d2;
-  --ink:#1c1e22; --dim:#5d6470; --dim2:#8b919c;
+  --ink:#1c1e22; --dim:#5d6470; --dim2:#686f7a;
   --acc:#4a5578; --acc2:#3f7a6d; --warn:#a37b1e; --bad:#b04438; --ok:#1e8a56;
 }
 [data-theme="paper"] .brand h1,[data-theme="paper"] .viewhead h2{font-family:var(--font-display);font-weight:500;letter-spacing:-.01em}
