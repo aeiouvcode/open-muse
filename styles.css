@@ -423,7 +423,7 @@ body.agent-busy #mstrip .ms-dot{background:var(--acc2);animation:st-pulse 1.5s v
 [data-theme="serious"] .viewhead h2{font-family:var(--font-display);font-weight:500;font-size:22px;letter-spacing:-.01em}
 [data-theme="serious"] .btn{background:var(--panel);border-radius:4px}
 [data-theme="serious"] .btn:hover{border-color:var(--ink)}
-[data-theme="serious"] .btn.pri{border-radius:4px}
+[data-theme="serious"] .btn.pri{background:var(--acc-btn);border-color:var(--acc-btn);border-radius:4px}
 [data-theme="serious"] #sendbtn{border-radius:4px}
 [data-theme="serious"] input,[data-theme="serious"] select,[data-theme="serious"] textarea{background:var(--panel);border-radius:4px}
 [data-theme="serious"] input:focus,[data-theme="serious"] select:focus,[data-theme="serious"] textarea:focus{border-color:var(--acc)}
