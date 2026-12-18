@@ -15,6 +15,10 @@
   --bg:#f2efe7; --bg2:#e9e4d7; --panel:#fbf9f3; --panel2:#efeadd; --line:#d9d1bd;
   --ink:#211c13; --dim:#50493b; --dim2:#746a53;
   --acc:#bc4518; --acc2:#476a58; --warn:#a5761b; --bad:#a83a28; --ok:#337a4c;
+  /* fill + ink as a pair: --acc is the brand colour for decoration (borders, bars, LEDs);
+     --acc-btn is the same colour darkened until a white label reaches 9:1, and is used
+     only where text sits on the fill, always with --on-acc as that text. */
+  --acc-btn:#802f10; --on-acc:#fff;
   --r:8px; --pad:22px; --fs:15px;
   --font-ui:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --font-display:"Newsreader",Georgia,"Times New Roman",serif;
@@ -25,22 +29,26 @@
   --bg:#f2efe7; --bg2:#e9e4d7; --panel:#fbf9f3; --panel2:#efeadd; --line:#d9d1bd;
   --ink:#211c13; --dim:#50493b; --dim2:#746a53;
   --acc:#bc4518; --acc2:#476a58; --warn:#a5761b; --bad:#a83a28; --ok:#337a4c;
+  --acc-btn:#802f10; --on-acc:#fff;
   --r:8px;
 }
 [data-theme="ember"]{
   --bg:#100d0c; --bg2:#161110; --panel:#1c1615; --panel2:#241c1a; --line:#322723;
   --ink:#efe7e2; --dim:#b1a69e; --dim2:#8e7f76;
   --acc:#e08a5a; --acc2:#c9a15a; --warn:#e0b34b; --bad:#e0756a; --ok:#63bd8a;
+  --acc-btn:#673f29; --on-acc:#fff;
 }
 [data-theme="violet"]{ /* the original Open Muse palette */
   --bg:#0b0d12; --bg2:#10141d; --panel:#141926; --panel2:#1a2132; --line:#232b3f;
   --ink:#e8ecf4; --dim:#a5acbc; --dim2:#798399;
   --acc:#7c6cf5; --acc2:#4ec9b0; --warn:#e8b34b; --bad:#e26d6d; --ok:#56c98d;
+  --acc-btn:#473e8b; --on-acc:#fff;
 }
 [data-theme="paper"]{
   --bg:#f5f4f1; --bg2:#eceae6; --panel:#ffffff; --panel2:#f0eeea; --line:#dcd8d2;
   --ink:#1c1e22; --dim:#474d56; --dim2:#686f7a;
   --acc:#4a5578; --acc2:#3f7a6d; --warn:#a37b1e; --bad:#b04438; --ok:#1e8a56;
+  --acc-btn:#3f4866; --on-acc:#fff;
 }
 [data-theme="paper"] .brand h1,[data-theme="paper"] .viewhead h2{font-family:var(--font-display);font-weight:500;letter-spacing:-.01em}
 [data-density="compact"]{ --pad:14px; --r:10px; }
@@ -89,7 +97,7 @@ main{display:flex;flex-direction:column;min-width:0;min-height:0;background:radi
 /* ---------- chat ---------- */
 #chatlog{flex:1;overflow-y:auto;padding:var(--pad);display:flex;flex-direction:column;gap:14px;min-height:0}
 .msg{max-width:72%;padding:11px 14px;border-radius:16px;white-space:pre-wrap;word-break:break-word}
-.msg.user{align-self:flex-end;background:var(--acc);color:#fff;border-bottom-right-radius:5px}
+.msg.user{align-self:flex-end;background:var(--acc-btn);color:var(--on-acc);border-bottom-right-radius:5px}
 .msg.muse{align-self:flex-start;background:var(--panel);border:1px solid var(--line);border-bottom-left-radius:5px}
 .msg.sys{align-self:center;background:none;border:1px dashed var(--line);color:var(--dim);font-size:13px;max-width:88%;text-align:center}
 .msg .meta{font-size:13px;color:var(--dim2);margin-top:6px}
@@ -100,7 +108,7 @@ main{display:flex;flex-direction:column;min-width:0;min-height:0;background:radi
 .card .row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .btn{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:7px 13px;font-size:13px}
 .btn:hover{border-color:var(--acc)}
-.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.pri{background:var(--acc-btn);border-color:var(--acc-btn);color:var(--on-acc)}
 .btn.okb{border-color:#2c4d3d;color:var(--ok)}
 .btn.badb{border-color:#4d2c2c;color:var(--bad)}
 .btn:disabled{opacity:.45;cursor:default}
@@ -109,7 +117,7 @@ main{display:flex;flex-direction:column;min-width:0;min-height:0;background:radi
 #micbtn{min-width:46px;min-height:46px;align-self:stretch}
 #micbtn.listening{color:#fff;background:var(--acc,#bc4518);animation:micpulse 1.6s ease-in-out infinite}
 @keyframes micpulse{0%,100%{opacity:1}50%{opacity:.65}}
-#sendbtn{background:var(--acc);border-radius:6px;padding:11px 16px;color:#fff;font-weight:600}
+#sendbtn{background:var(--acc-btn);border-radius:6px;padding:11px 16px;color:var(--on-acc);font-weight:600}
 #sendbtn:disabled{opacity:.4}
 .typing{display:inline-flex;gap:4px;padding:4px 0}
 .typing i{width:6px;height:6px;border-radius:50%;background:var(--dim);animation:b 1.2s infinite}
@@ -151,7 +159,7 @@ main{display:flex;flex-direction:column;min-width:0;min-height:0;background:radi
 .seg{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
 .seg button{padding:6px 11px;font-size:13px;color:var(--dim);border-left:1px solid var(--line)}
 .seg button:first-child{border-left:none}
-.seg button.on{background:var(--acc);color:#fff}
+.seg button.on{background:var(--acc-btn);color:var(--on-acc)}
 
 /* ---------- dock ---------- */
 .dock header{padding:15px 16px 11px;border-bottom:1px solid var(--line)}
@@ -385,7 +393,7 @@ input[type=checkbox]{width:18px;height:18px;accent-color:var(--acc);flex:none}
 #mstrip .ms-dot{width:9px;height:9px;border-radius:50%;background:var(--dim2);flex:none;transition:background .3s}
 body.agent-busy #mstrip .ms-dot{background:var(--acc2);animation:st-pulse 1.5s var(--ease) infinite}
 #mstrip .ms-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#mstrip .ms-badge{background:var(--acc);color:#fff;border-radius:99px;padding:1px 8px;font-size:13px;font-weight:600;flex:none}
+#mstrip .ms-badge{background:var(--acc-btn);color:var(--on-acc);border-radius:99px;padding:1px 8px;font-size:13px;font-weight:600;flex:none}
 #mstrip .ms-x{background:none;border:none;color:var(--dim);font-size:17px;line-height:1;padding:6px 8px;cursor:pointer;min-height:32px}
 #mstrip .ms-x:hover{color:var(--text)}}
 @media (max-width:820px){#mstrip{padding-left:64px}}
@@ -412,8 +420,8 @@ body.agent-busy #mstrip .ms-dot{background:var(--acc2);animation:st-pulse 1.5s v
 [data-theme="serious"] .viewhead h2{font-family:var(--font-display);font-weight:500;font-size:22px;letter-spacing:-.01em}
 [data-theme="serious"] .btn{background:var(--panel);border-radius:4px}
 [data-theme="serious"] .btn:hover{border-color:var(--ink)}
-[data-theme="serious"] .btn.pri{background:var(--acc);border-color:var(--acc);color:#faf7f0}
-[data-theme="serious"] #sendbtn{border-radius:4px;color:#faf7f0}
+[data-theme="serious"] .btn.pri{background:var(--acc-btn);border-color:var(--acc-btn);color:var(--on-acc)}
+[data-theme="serious"] #sendbtn{border-radius:4px;color:var(--on-acc)}
 [data-theme="serious"] input,[data-theme="serious"] select,[data-theme="serious"] textarea{background:var(--panel);border-radius:4px}
 [data-theme="serious"] input:focus,[data-theme="serious"] select:focus,[data-theme="serious"] textarea:focus{border-color:var(--acc)}
 [data-theme="serious"] .modebtn.on{background:var(--ink);color:var(--bg)}
