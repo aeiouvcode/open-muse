@@ -424,7 +424,7 @@ body.agent-busy #mstrip .ms-dot{background:var(--acc2);animation:st-pulse 1.5s v
 [data-theme="serious"] .btn{background:var(--panel);border-radius:4px}
 [data-theme="serious"] .btn:hover{border-color:var(--ink)}
 [data-theme="serious"] .btn.pri{background:var(--acc);border-color:var(--acc);color:#faf7f0}
-[data-theme="serious"] #sendbtn{border-radius:4px;color:#faf7f0}
+[data-theme="serious"] #sendbtn{border-radius:4px}
 [data-theme="serious"] input,[data-theme="serious"] select,[data-theme="serious"] textarea{background:var(--panel);border-radius:4px}
 [data-theme="serious"] input:focus,[data-theme="serious"] select:focus,[data-theme="serious"] textarea:focus{border-color:var(--acc)}
 [data-theme="serious"] .modebtn.on{background:var(--ink);color:var(--bg)}
