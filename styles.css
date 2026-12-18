@@ -19,7 +19,8 @@
      LEDs, the checkpoint rule. --acc-btn is THE FILL USED FOR LABELLED SURFACES - the
      colour a label can actually sit on - and --on-acc is that label. They are declared
      together so a new theme gets both or neither. Serious sets its fill to its ink because
-     that is the design it already had, which is why its value is not a darker accent. */
+     that is the design it already had, which is why its value is not a darker accent.
+     9:1 required; this is the lightest fill that clears it with white. */
   --acc-btn:#211c13; --on-acc:#f2efe7;
   --r:8px; --pad:22px; --fs:15px;
   --font-ui:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
@@ -44,7 +45,7 @@
   --bg:#0b0d12; --bg2:#10141d; --panel:#141926; --panel2:#1a2132; --line:#232b3f;
   --ink:#e8ecf4; --dim:#a5acbc; --dim2:#798399;
   --acc:#7c6cf5; --acc2:#4ec9b0; --warn:#e8b34b; --bad:#e26d6d; --ok:#56c98d;
-  --acc-btn:#473e8c; --on-acc:#fff;
+  --acc-btn:#453c88; --on-acc:#fff;
 }
 [data-theme="paper"]{
   --bg:#f5f4f1; --bg2:#eceae6; --panel:#ffffff; --panel2:#f0eeea; --line:#dcd8d2;
