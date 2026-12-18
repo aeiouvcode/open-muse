@@ -77,7 +77,7 @@ main{display:flex;flex-direction:column;min-width:0;min-height:0;background:radi
 .brand h1 .dot{width:11px;height:11px;border-radius:50%;background:conic-gradient(var(--acc),var(--acc2),var(--acc));box-shadow:0 0 14px #7c6cf588}
 .brand p{color:var(--dim);font-size:13px;margin-top:3px}
 .rail nav{padding:10px;display:flex;flex-direction:column;gap:2px}
-.navbtn{display:flex;align-items:center;gap:10px;padding:9px 11px;border-radius:10px;color:var(--dim);font-size:14px;text-align:left;width:100%}
+.navbtn{display:flex;align-items:center;gap:10px;padding:9px 11px;border-radius:10px;color:var(--ink);font-size:14px;text-align:left;width:100%}
 .navbtn:hover{background:var(--panel);color:var(--ink)}
 .navbtn.on{background:var(--panel2);color:var(--ink)}
 .navbtn svg{width:16px;height:16px;flex:none}
@@ -270,7 +270,7 @@ input[type=checkbox]{width:18px;height:18px;accent-color:var(--acc);flex:none}
 /* mode bar */
 #modebar{display:flex;align-items:center;gap:10px;padding:8px var(--pad);border-bottom:1px solid var(--line);flex-wrap:wrap}
 .modeswitch{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.modebtn{padding:6px 14px;font-size:13px;color:var(--dim)}
+.modebtn{padding:6px 14px;font-size:13px;color:var(--ink)}
 .modebtn.on{background:var(--panel2);color:var(--ink)}
 .modenote{font-size:13px;color:var(--dim2)}
 #modebar .coderonly{display:none}
@@ -397,7 +397,7 @@ input[type=checkbox]{width:18px;height:18px;accent-color:var(--acc);flex:none}
 body.agent-busy #mstrip .ms-dot{background:var(--acc2);animation:st-pulse 1.5s var(--ease) infinite}
 #mstrip .ms-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #mstrip .ms-badge{background:var(--acc);color:#fff;border-radius:99px;padding:1px 8px;font-size:13px;font-weight:600;flex:none}
-#mstrip .ms-x{background:none;border:none;color:var(--dim);font-size:17px;line-height:1;padding:6px 8px;cursor:pointer;min-height:32px}
+#mstrip .ms-x{background:none;border:none;color:var(--ink);font-size:17px;line-height:1;padding:6px 8px;cursor:pointer;min-height:32px}
 #mstrip .ms-x:hover{color:var(--text)}}
 @media (max-width:820px){#mstrip{padding-left:64px}}
 
@@ -468,7 +468,7 @@ body.agent-busy #mstrip .ms-dot{background:var(--acc2);animation:st-pulse 1.5s v
 #modebar.coder+.coderbench{display:block!important}
 .cb-main{display:flex;align-items:stretch;gap:7px;flex-wrap:wrap}.cb-main button{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:7px;min-height:42px;padding:6px 11px;cursor:pointer;text-align:left}.cb-main button:hover{border-color:var(--accent)}
 .cb-plan{display:grid!important;grid-template-columns:10px auto;column-gap:8px;min-width:205px}.cb-plan .cb-led{grid-row:1/3;width:8px;height:8px;border-radius:99px;background:var(--dim2);margin-top:5px}.cb-plan b,.cb-session b{font-size:13px}.cb-plan small{grid-column:2;font-size:13px;color:var(--dim)}.cb-plan.on{border-color:var(--accent);background:color-mix(in srgb,var(--paper) 86%,var(--accent) 14%)}.cb-plan.on .cb-led{background:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent)}
-.cb-session{display:flex!important;flex-direction:column;min-width:130px}.cb-session span{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}.cb-action{font-size:13px!important}.cb-context{display:grid;grid-template-columns:auto minmax(90px,1fr) auto auto;gap:8px;align-items:center;margin-top:9px;font-size:13px;color:var(--dim)}.cb-track{height:4px;background:var(--line);border-radius:9px;overflow:hidden}.cb-track i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}.cb-context b{color:var(--ink);font-size:13px}.cb-resume{border-top:1px solid var(--line);margin-top:9px;padding-top:8px;font-size:13px;line-height:1.45;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cb-bench{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:7px;font-size:13px;color:var(--dim)}.cb-bench b{color:var(--ink)}.cb-bench .btn{font-size:13px!important;padding:2px 8px!important}
+.cb-session{display:flex!important;flex-direction:column;min-width:130px}.cb-session span{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}.cb-action{font-size:13px!important}.cb-context{display:grid;grid-template-columns:auto minmax(90px,1fr) auto auto;gap:8px;align-items:center;margin-top:9px;font-size:13px;color:var(--ink)}.cb-track{height:4px;background:var(--line);border-radius:9px;overflow:hidden}.cb-track i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}.cb-context b{color:var(--ink);font-size:13px}.cb-resume{border-top:1px solid var(--line);margin-top:9px;padding-top:8px;font-size:13px;line-height:1.45;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cb-bench{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:7px;font-size:13px;color:var(--ink)}.cb-bench b{color:var(--ink)}.cb-bench .btn{font-size:13px!important;padding:2px 8px!important}
 .msg.checkpoint{border-left:3px solid var(--accent);background:color-mix(in srgb,var(--paper) 90%,var(--accent) 10%)}
 @media(max-width:700px){.coderbench{margin:8px 10px 0;padding:9px}.cb-plan{min-width:170px;flex:1}.cb-session{min-width:105px}.cb-action{flex:1;text-align:center!important}.cb-context{grid-template-columns:auto 1fr auto}.cb-resume{white-space:normal;max-height:44px}.coderbench+.chatlog{} }
 
@@ -603,7 +603,7 @@ html[data-theme] select{padding-right:28px;background-image:linear-gradient(45de
 /* ---------- conversations (chat list) ---------- */
 .chatlistwrap{padding:10px 10px 4px;border-top:1px solid var(--line)}
 .chatlisthead{display:flex;align-items:center;justify-content:space-between;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim2);padding:0 4px 6px}
-#newconvobtn{border:1px solid var(--line);background:none;color:var(--dim);font:inherit;font-size:13px;border-radius:7px;padding:2px 8px;cursor:pointer}
+#newconvobtn{border:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:13px;border-radius:7px;padding:2px 8px;cursor:pointer}
 #newconvobtn:hover{color:var(--acc);border-color:var(--acc)}
 #chatlist{display:flex;flex-direction:column;gap:2px;max-height:180px;overflow-y:auto}
 .convo{display:flex;align-items:center;gap:4px;border-radius:8px;padding:1px 2px}
@@ -646,7 +646,7 @@ html[data-theme] select{padding-right:28px;background-image:linear-gradient(45de
 
 .mhsearchrow{display:flex;gap:8px;align-items:center}
 .mhsearchrow input{flex:1;min-width:0}
-.actrow{display:flex;align-items:center;gap:7px;width:100%;margin:4px 0 2px;padding:6px 9px;font:inherit;font-size:13px;color:var(--dim);text-align:left;background:var(--bg2);border:1px solid var(--line);border-radius:9px;cursor:pointer}
+.actrow{display:flex;align-items:center;gap:7px;width:100%;margin:4px 0 2px;padding:6px 9px;font:inherit;font-size:13px;color:var(--ink);text-align:left;background:var(--bg2);border:1px solid var(--line);border-radius:9px;cursor:pointer}
 .actrow:hover{border-color:var(--acc);color:var(--txt)}
 .actrow .ar-ic{flex:none;width:12px}
 
@@ -665,7 +665,7 @@ html[data-theme] select{padding-right:28px;background-image:linear-gradient(45de
 
 /* gen-37: goals viewhead action row + ghost buttons */
 .viewhead .viewactions{flex-basis:100%;display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:2px}
-.btn.ghost{background:transparent;color:var(--dim);font-size:13px;padding:5px 10px;min-height:36px}
+.btn.ghost{background:transparent;color:var(--ink);font-size:13px;padding:5px 10px;min-height:36px}
 .btn.ghost:hover{color:var(--ink)}
 @media (max-width:820px){
 .habit{flex-wrap:wrap;row-gap:8px}
@@ -698,7 +698,7 @@ html[data-theme] select{padding-right:28px;background-image:linear-gradient(45de
 .agdetails{margin-top:7px;font-size:13px}
 .agrow .agdesc{font-size:13px;line-height:1.65;margin:2px 0 8px;overflow-wrap:anywhere}
 .agmanage{display:flex;justify-content:flex-end}
-.agrow .agremove{min-height:44px;background:transparent;border-color:transparent;color:var(--dim);font-size:13px;padding:8px 10px}
+.agrow .agremove{min-height:44px;background:transparent;border-color:transparent;color:var(--ink);font-size:13px;padding:8px 10px}
 .agrow .agremove:hover{color:var(--bad);border-color:var(--line)}
 
 #view-workforce .trow > .small,#autolist > .small{color:var(--ink)!important;line-height:1.6}
