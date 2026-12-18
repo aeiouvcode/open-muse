@@ -115,7 +115,7 @@
     <!-- GOALS -->
     <section class="view" id="view-goals">
       <div class="viewhead"><h2>Goals &amp; plans</h2><span class="sub">Muse turns goals into plans, then advances them step by step. Sensitive steps wait for your approval.</span>
-        <div class="viewactions"><button class="btn pri" id="newgoalbtn">+ New goal</button><label class="trow checkrow" style="gap:6px"><input type="checkbox" id="autonomycb"><span class="small" style="font-size:12px;color:var(--dim)">Autonomous</span></label>
+        <div class="viewactions"><button class="btn pri" id="newgoalbtn">+ New goal</button><label class="trow checkrow" style="gap:6px"><input type="checkbox" id="autonomycb"><span class="small" style="font-size:13px;color:var(--dim)">Autonomous</span></label>
         <span style="flex:1"></span><button class="btn ghost" id="exportmd">Export Markdown</button><button class="btn ghost" id="exportcsv">Export CSV</button></div></div>
       <div class="viewbody">
         <div class="taskbox">
@@ -149,15 +149,15 @@
           <div id="rosterlist"></div>
           <div class="trow"><input id="newagentname" placeholder="Agent name - e.g. Data analyst" maxlength="40"><input id="newagentprompt" placeholder="Specialty - how this agent thinks and what it outputs" maxlength="280"><button class="btn" id="addagentbtn">Add agent</button></div>
           <div class="trow" style="margin-top:6px"><button class="btn" id="exportteambtn">Share team</button><button class="btn" id="importteambtn">Import team</button><input type="file" id="importteamfile" accept="application/json,.json" hidden>
-            <span class="small" style="color:var(--dim2);font-size:11.5px">A team file carries your custom agents and automations as JSON - share it and someone else's Muse can adopt the same crew.</span></div>
+            <span class="small" style="color:var(--dim2);font-size:13px">A team file carries your custom agents and automations as JSON - share it and someone else's Muse can adopt the same crew.</span></div>
         </div>
         <div class="taskbox">
           <h3 style="margin:0">Automations</h3>
-          <div class="sub" style="font-size:12px;color:var(--dim)">Recurring prompts Muse runs on a schedule while this tab is open. Tab closed = orb asleep: missed runs surface as honest catch-ups on your return - they never run somewhere else.</div>
+          <div class="sub" style="font-size:13px;color:var(--dim)">Recurring prompts Muse runs on a schedule while this tab is open. Tab closed = orb asleep: missed runs surface as honest catch-ups on your return - they never run somewhere else.</div>
           <div id="autolist"></div>
           <div class="trow"><input id="newautotext" placeholder="e.g. Review my active goal and suggest the next move" maxlength="280"><select id="newautocad" aria-label="Automation frequency"><option value="hourly">Hourly</option><option value="daily" selected>Daily</option><option value="weekly">Weekly</option></select><button class="btn" id="addautobtn">Add automation</button></div>
         </div>
-        <div class="small" style="color:var(--dim2);font-size:12px">Run a workforce from any goal card (Goals &amp; plans &rarr; Workforce). The coordinator splits the goal into a dependency graph of subtasks, assigns each to a roster agent, runs independent subtasks in parallel waves, hands each agent its dependencies' output, then merges everything into one deliverable. Adapted from Eigent's open-source workforce, rebuilt for this browser.</div>
+        <div class="small" style="color:var(--dim2);font-size:13px">Run a workforce from any goal card (Goals &amp; plans &rarr; Workforce). The coordinator splits the goal into a dependency graph of subtasks, assigns each to a roster agent, runs independent subtasks in parallel waves, hands each agent its dependencies' output, then merges everything into one deliverable. Adapted from Eigent's open-source workforce, rebuilt for this browser.</div>
       </div>
     </section>
 
@@ -174,7 +174,7 @@
       <div class="viewbody">
         <div class="toolgrid" id="toolgrid"></div>
         <div class="trow" style="margin-bottom:8px"><button class="btn" id="buildtoolbtn">+ Have Muse build a tool</button>
-          <span class="small" style="color:var(--dim2);font-size:12px">Muse writes the code, gates it, sandbox-tests it - you approve before it joins the registry.</span></div>
+          <span class="small" style="color:var(--dim2);font-size:13px">Muse writes the code, gates it, sandbox-tests it - you approve before it joins the registry.</span></div>
         <div class="tsec">
           <h3>Prompt library</h3>
           <div class="small">Prompts you reach for often - one tap drops one into the composer, ready to edit or send. Stored in your VM like everything else.</div>
@@ -245,7 +245,7 @@
             <button class="btn pri" id="evodraft">Draft proposal</button>
             <button class="btn" id="evoself">Run self-tests</button>
           </div>
-          <div class="small" id="evohint" style="font-size:11.5px;color:var(--dim2)"></div>
+          <div class="small" id="evohint" style="font-size:13px;color:var(--dim2)"></div>
         </div>
         <div id="evolist"></div>
       </div>
@@ -266,11 +266,11 @@
           </select></div>
         <div class="field" id="localurlwrap" hidden><label>Local server base URL</label>
           <input id="setlocalurl" placeholder="http://localhost:11434/v1" autocomplete="off" spellcheck="false">
-          <div class="small" style="font-size:11.5px;color:var(--dim2);margin-top:4px">Ollama listens on 11434, LM Studio on 1234. The model list refresh reads what your server has.</div></div>
+          <div class="small" style="font-size:13px;color:var(--dim2);margin-top:4px">Ollama listens on 11434, LM Studio on 1234. The model list refresh reads what your server has.</div></div>
         <div class="field"><label id="keylabel">API key (stored in this browser only, sent only to your provider)</label>
           <input type="password" id="setkey" autocomplete="off" placeholder="sk-or-...">
-          <div class="small" id="keyhint" style="font-size:11.5px;color:var(--dim2);margin-top:4px"></div>
-          <div class="small" style="font-size:11.5px;color:var(--dim2);margin-top:6px">Every key - model, search, Monid, MCP server - is spent through one credential broker: it attaches the key itself, only to that service's own address, logs each use (and every refused destination) in the Audit trail, and keeps keys out of the rest of the code. It stops accidents and sloppy code paths; like any in-app guard, it is hygiene, not a hardware vault.</div></div>
+          <div class="small" id="keyhint" style="font-size:13px;color:var(--dim2);margin-top:4px"></div>
+          <div class="small" style="font-size:13px;color:var(--dim2);margin-top:6px">Every key - model, search, Monid, MCP server - is spent through one credential broker: it attaches the key itself, only to that service's own address, logs each use (and every refused destination) in the Audit trail, and keeps keys out of the rest of the code. It stops accidents and sloppy code paths; like any in-app guard, it is hygiene, not a hardware vault.</div></div>
         <div class="field" style="display:flex;gap:9px;align-items:center">
           <input type="checkbox" id="setsavekey" style="width:auto">
           <label for="setsavekey" style="margin:0;display:inline;font-size:13px">Remember key on this device (kept inside your Personal VM - encrypted when a passphrase is set)</label></div>
@@ -283,11 +283,11 @@
               <button class="btn" id="testmodels" title="Probe every listed model with a one-token reply">Test</button>
             </div>
           </div>
-          <div class="small" id="modelhint" style="font-size:11.5px;color:var(--dim2);margin-top:4px"></div>
+          <div class="small" id="modelhint" style="font-size:13px;color:var(--dim2);margin-top:4px"></div>
           <input id="setmodelcustom" placeholder="or type a model id - e.g. llama3.1:8b" autocomplete="off" spellcheck="false" style="margin-top:6px" hidden>
           <div id="modeltest"></div></div>
         <div class="field" id="enginewrap" hidden><label>Built-in engine</label>
-          <div class="small" id="enginestate" style="font-size:12px;color:var(--dim)">No model loaded.</div>
+          <div class="small" id="enginestate" style="font-size:13px;color:var(--dim)">No model loaded.</div>
           <div style="display:flex;gap:8px;align-items:center;margin-top:6px">
             <button class="btn" id="engineload">Load model</button>
             <button class="btn" id="engineunload" hidden>Unload</button>
@@ -297,7 +297,7 @@
           <div id="enginebenchout" style="margin-top:2px"></div>
           <div id="modelhub"></div>
           <input id="enginecustom" placeholder="or a custom Hugging Face repo - e.g. onnx-community/Qwen3-4B-Instruct-ONNX" autocomplete="off" spellcheck="false" style="margin-top:8px">
-          <div class="small" style="font-size:11.5px;color:var(--dim2);margin-top:6px">Runs fully on this device - WebGPU when available, plain WASM otherwise (slower, works everywhere). The first load downloads the weights once from Hugging Face; after that they come from this browser's cache and work offline. Custom repos need a q4 (WASM) or q4f16 (WebGPU) ONNX variant to load. Nothing you type ever leaves this device on this engine.</div></div>
+          <div class="small" style="font-size:13px;color:var(--dim2);margin-top:6px">Runs fully on this device - WebGPU when available, plain WASM otherwise (slower, works everywhere). The first load downloads the weights once from Hugging Face; after that they come from this browser's cache and work offline. Custom repos need a q4 (WASM) or q4f16 (WebGPU) ONNX variant to load. Nothing you type ever leaves this device on this engine.</div></div>
         <div class="field"><label>Personal VM passphrase (optional - encrypts local storage with a key only you hold)</label>
           <input type="password" id="setpass" autocomplete="new-password" placeholder="leave blank to keep storage unencrypted"></div>
         <div class="field"><label>Backup</label>
@@ -307,12 +307,12 @@
             <input type="file" id="backupfile" accept="application/json,.json" style="display:none">
           </div>
           <div id="backupout" style="margin-top:6px"></div>
-          <div class="small" style="font-size:11.5px;color:var(--dim2);margin-top:6px">One JSON file with everything: chats, goals, habits, memory, workforce, automations, tools, studio apps, audit. Keys never leave the device - API keys, MCP keys and privacy-cloak originals are NOT in the file, so it is safe to store anywhere. Importing can merge into what is here (newer copy wins on conflicts) or replace everything - either way it shows exactly what the file holds first.</div></div>
+          <div class="small" style="font-size:13px;color:var(--dim2);margin-top:6px">One JSON file with everything: chats, goals, habits, memory, workforce, automations, tools, studio apps, audit. Keys never leave the device - API keys, MCP keys and privacy-cloak originals are NOT in the file, so it is safe to store anywhere. Importing can merge into what is here (newer copy wins on conflicts) or replace everything - either way it shows exactly what the file holds first.</div></div>
         <div class="field"><label style="display:flex;gap:9px;align-items:center;font-size:13px"><input type="checkbox" id="cloakon" style="width:auto"><span>Privacy cloak - swap private data for synthetic twins before anything leaves this browser</span></label>
-          <div class="small" style="font-size:12px;color:var(--dim);margin-top:6px">When on, every outbound model call - chat, goals, teams, automations, everything - is scrubbed first: emails, phone numbers and card/ID numbers are detected automatically, and anything you teach below is cloaked too. Each real value gets one consistent synthetic twin, so the model still reasons over coherent text. Replies are un-swapped before you see them, so you always read your real data. Twins live only in this browser's store - encrypted when a passphrase is set - and audit logs record counts, never values.</div>
+          <div class="small" style="font-size:13px;color:var(--dim);margin-top:6px">When on, every outbound model call - chat, goals, teams, automations, everything - is scrubbed first: emails, phone numbers and card/ID numbers are detected automatically, and anything you teach below is cloaked too. Each real value gets one consistent synthetic twin, so the model still reasons over coherent text. Replies are un-swapped before you see them, so you always read your real data. Twins live only in this browser's store - encrypted when a passphrase is set - and audit logs record counts, never values.</div>
           <div id="cloakrules" style="margin-top:8px"></div>
           <div class="trow" style="margin-top:8px"><input id="cloakreal" placeholder="Real value to cloak - e.g. your full name" maxlength="120"><input id="cloaktwin" placeholder="Twin (blank = Muse picks one)" maxlength="120" spellcheck="false"><button class="btn" id="cloakadd">Add</button></div>
-          <div class="small" id="cloakstats" style="font-size:11.5px;color:var(--dim2);margin-top:4px"></div></div>
+          <div class="small" id="cloakstats" style="font-size:13px;color:var(--dim2);margin-top:4px"></div></div>
         <div class="field"><label>Appearance</label>
           <div class="themerow" id="themerow">
             <button class="swatch" data-theme-pick="serious" title="Atelier (default)" style="background:#f2efe7;border-color:#c9c1ac"></button>
@@ -326,11 +326,11 @@
           <input type="checkbox" id="setstrip" style="width:auto" checked>
           <label for="setstrip" style="margin:0;display:inline;font-size:13px">Status strip on small screens (one line up top showing what Muse is doing - hide it anytime with its &times;)</label></div>
         <div class="field" id="appfield" hidden><label>This app</label>
-          <div class="small" id="appstatus" style="font-size:12px;color:var(--dim)"></div>
+          <div class="small" id="appstatus" style="font-size:13px;color:var(--dim)"></div>
           <div style="display:flex;gap:8px;align-items:center;margin-top:6px" id="appinstallrow" hidden>
             <button class="btn" id="appinstallbtn">Install Open Muse</button>
           </div>
-          <div class="small" id="appnote" style="font-size:11.5px;color:var(--dim2);margin-top:6px"></div>
+          <div class="small" id="appnote" style="font-size:13px;color:var(--dim2);margin-top:6px"></div>
         </div>
         <div class="field"><label>Compatibility</label><div class="compat" id="compatlist"></div></div>
         <div class="row" style="display:flex;gap:9px">
@@ -339,7 +339,7 @@
           <button class="btn" id="exportbtn">Export my data</button>
           <button class="btn badb" id="wipeallbtn">Erase everything</button>
         </div>
-        <p class="small" style="color:var(--dim2);font-size:12px;margin-top:18px">Open Muse is open source and runs entirely in your browser. With a passphrase set, the store is encrypted with AES-GCM using a key derived from your passphrase - forget it and the data is unrecoverable by design.</p>
+        <p class="small" style="color:var(--dim2);font-size:13px;margin-top:18px">Open Muse is open source and runs entirely in your browser. With a passphrase set, the store is encrypted with AES-GCM using a key derived from your passphrase - forget it and the data is unrecoverable by design.</p>
       </div>
     </section>
   </main>
@@ -367,7 +367,7 @@
     </section>
     <section>
       <div class="lbl">Sentinel</div>
-      <div style="font-size:12px;color:var(--dim)">Sensitive actions - sending, sharing, spending - always pause for your explicit approval.</div>
+      <div style="font-size:13px;color:var(--dim)">Sensitive actions - sending, sharing, spending - always pause for your explicit approval.</div>
     </section>
     <div class="dock-mini"><span id="st-dot2"></span><span class="minibadge" id="st-minipending" hidden>0</span></div>
   </aside>
